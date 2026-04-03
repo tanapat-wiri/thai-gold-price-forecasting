@@ -18,7 +18,3 @@ To analyze and forecast monthly gold bar prices in Thailand (2014-2023) to under
 ## 📈 Key Results & Economic Insights
 * **Model Evaluation:** Evaluated forecasting performance using RMSE, achieving **2,916.96** with the SMA model.
 * **Critical Insights:** The diagnostic tests (showing non-normal distribution and lack of white noise) revealed the limitations of traditional univariate statistical models for this specific asset. The study concluded that gold prices are heavily influenced by complex external **macroeconomic factors**—such as global monetary policies and safe-haven asset demand—which cannot be fully captured by historical price data alone.
-
-## 📁 Repository Structure
-* `/code`: Contains the R scripts for statistical testing and time series modeling.
-* `/report`: Contains the full academic project report (PDF).
